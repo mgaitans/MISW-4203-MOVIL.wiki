@@ -1,6 +1,11 @@
 # Backlog 
 **Backlog**: https://xxxxxp.com/
 
+**Reunión de equipo**:  
+* semana 1  https://video-evidencia-reunion.com/
+* semana 2  https://video-evidencia-reunion.com/
+
+
 1. Se crea el backlog de producto con base en las historias de usuario HU01 – HU08. El backlog incluye las tareas asociadas a cada historia, la estimación de los puntos de las historias de usuario y la asignación de estas tareas para cada uno de los sprints de desarrollo. 
 
 2. Configurar el repositorio para que tenga tres “milestones” (uno por cada sprint de desarrollo) con sus respectivas fechas y las etiquetas que el equipo decida. https://docs.github.com/es/issues/using-labels-and-milestones-to-track-work/viewing-your-milestones-progress
