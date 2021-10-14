@@ -1,0 +1,1 @@
+![](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/HU.png)Historias de usuario vinilos
