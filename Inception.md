@@ -3,7 +3,7 @@
 
 1. Se crea el backlog de producto con base en las historias de usuario HU01 – HU08. El backlog incluye las tareas asociadas a cada historia, la estimación de los puntos de las historias de usuario y la asignación de estas tareas para cada uno de los sprints de desarrollo. 
 
-2. Configurar el repositorio para que tenga tres “milestones” (uno por cada sprint de desarrollo) con sus respectivas fechas y las etiquetas que el equipo decida. 
+2. Configurar el repositorio para que tenga tres “milestones” (uno por cada sprint de desarrollo) con sus respectivas fechas y las etiquetas que el equipo decida. https://docs.github.com/es/issues/using-labels-and-milestones-to-track-work/viewing-your-milestones-progress
 
 3. Configurar el repositorio para que el proyecto tenga un tablero que tenga mínimo las columnas ToDo, Diseño, Implementación, Integración, Pruebas, Done. Si no sabe cómo hacerlo le recomendamos consultar el recurso: About project boards (https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/about-project-boards)
 
