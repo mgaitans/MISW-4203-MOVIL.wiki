@@ -1,7 +1,7 @@
 ### Franja de reunión acordadas por el equipo 
 |Reuniones |Quién|Dónde|
 |------------------------------|------------------------------|---------------------------|  
-|**Planificación:** Lunes 19:00 (Obligatoria)   <br/>**Consultas:** Jueves 19:00 (Opcional)  <br/>**Actualización:** Sábado 11:00 (Obligatoria) | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Desarrollo remoto, Meet, Zoom | 
+|**Planificación:** Lunes 18:30-19:30 (Obligatoria)   <br/>**Consultas:** Jueves 19:00-19:45 (Opcional)  <br/>**Actualización:** Sábado 17:00-18:00 (Obligatoria) | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Desarrollo remoto, Meet, Zoom | 
 
 ### Reglas de trabajo definidas por el equipo
 |Quién|Cuándo|Dónde|
@@ -24,9 +24,13 @@
 ### Ramas
 |Nombre Rama                  |Propósito| 
 |------------------------------|---------------------------| 
-|main|Desarrollo porcentual del proyecto del curso| 
-|develop|Desarrollo porcentual del proyecto del curso| 
-|release| Desarrollo porcentual y arreglo del proyecto del curso | 
-|Nombre por feature|Desarrollo respectivo de cada historia|
+|Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
+|Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí­ se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
+|Dev | En esta rama se integran los cambios desarrollados en cada feature. |
+|Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
+### Flujo
+---
+
+![](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/recursos/gitflow.jpg)
 
