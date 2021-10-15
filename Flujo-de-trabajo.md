@@ -8,7 +8,7 @@
 |---------------------------|------------------------------|---------------------------|  
 | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Tiempos estipulados por el equipo <br>Franja de reunión acordadas por el equipo| Desarrollo remoto, Meet, Zoom |
 
-|Acciones|
+| Mecánica de trabajo |
 |------------------------------| 
 |Desarrollo iteración 1 se implementaran dos historias de usuario |
 |Desarrollo iteración 2 se implementaran tres historias de usuario | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Tiempos estipulados por el equipo| Desarrollo remoto, Meet, Zoom | 
@@ -20,6 +20,15 @@
 |Cuando se haya finalizado el desarrollo de su tarea se debe hacer "pull request" de los cambios, mencionando al miembro del equipo disponible para la integración del código. El proceso de integración debe hacerse siguiendo la modalidad "squash and merge".|
 |El desarrollador debe hacer pruebas unitarias de sus cambios y verificar que no afecte el resto de funcionalidades.|
 |Ya que se usará Gitflow, en el repositorio habrá dos ramas fijas: "main" y "development". Para cada funcionalidad se creara una rama según el ticket que se haya creado para dicha tarea. Antes de cada release se creara una rama llamada "release" donde donde se haran las pruebas correspondientes antes del merge con la rama principal "main".|
+
+| Acuerdos |
+|------------------------------| 
+|Asistir de manera puntual a las reuniones planificadas por el equipo. En caso contrario, avisar con almenos 2 horas de anticipación si es posible reagendarla. |
+|Realizar los tutoriales de la materia antes del desarrollo de las actividades.|
+|Manterener actualizado el tablero de actividades y repositorio.|
+|Respetar las reglas del flujo de trabajo.|
+|Mantaner una comunicación tranparente y continua con el equipo.|
+|La comunicación será vía Slack. Cada miembro del equipo podrá usar este canal para aclarar dudas sobre las actividades, avisar cualquier complicación que tenga o dar aportes que puedan ayudar al desempeño.|
 
 ### Ramas
 |Nombre Rama                  |Propósito| 
