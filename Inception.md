@@ -1,5 +1,5 @@
 # Backlog 
-**Backlog**: https://xxxxxp.com/
+**Backlog**: https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
 
 **Reunión de equipo**:  
 * semana 1  https://video-evidencia-reunion.com/
