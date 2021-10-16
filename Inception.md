@@ -1,14 +1,25 @@
-# Backlog 
-**Backlog**: https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
+ 
+**Backlog**: <br /> 
+https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
+
+*** 
+
+**Formato cálculo de velocidad**
+<br>
+[Formato Calculo de velocidad](https://docs.google.com/spreadsheets/d/1tnp21qBWpwl3cun-OoNq9KmhyzM6byV0/edit#gid=659416104)
+***
 
 **Reunión de equipo**:  
 * semana 1  https://video-evidencia-reunion.com/
 * semana 2  https://video-evidencia-reunion.com/
+
+*** 
+
 * Prototipo digital - https://app.uizard.io/prototypes/6o515jyWWjteABweL73z/player
 
+*** 
 
-***
-
+ 
 
 1. Se crea el backlog de producto con base en las historias de usuario HU01 – HU08. El backlog incluye las tareas asociadas a cada historia, la estimación de los puntos de las historias de usuario y la asignación de estas tareas para cada uno de los sprints de desarrollo. 
 
