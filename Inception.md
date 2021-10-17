@@ -1,29 +1,33 @@
  
-**Backlog**: <br /> 
+# Backlog
+En el siguiente proyecto sólo se listan las HU que pertenecen al Backlog del proyecto de acuerdo a las iteraciones planificadas.
 https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
 
-*** 
+# Tablero del proyecto
+Los issues estan organizados por labels: `HU` y `subtask`. Así mismo se crearon 3 Milestones `Sprint 1` `Sprint 2` y `Sprint 3` según las iteraciones planteadas pare el proyecto.
+https://github.com/mgaitans/MISW-4203-MOVIL/projects/1
 
-**Formato cálculo de velocidad**
-<br>
+
+# Mapa de Historias de Usuario
+
+Enlace a Miro: [Mapa de Historias de Usuario](https://miro.com/app/board/o9J_lqcJt1Q=/)
+
+![Mapa HU](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/mapa_hu.jpg)
+
+# Formato cálculo de velocidad
+Para el `Sprint 1` la velocidad da un total de 25 puntos.
 [Formato Calculo de velocidad](https://docs.google.com/spreadsheets/d/1tnp21qBWpwl3cun-OoNq9KmhyzM6byV0/edit#gid=659416104)
-***
-
-**Reunión de equipo**:  
-* semana 1  https://video-evidencia-reunion.com/
-* semana 2  https://video-evidencia-reunion.com/
-
-*** 
-
-* Prototipo digital - https://app.uizard.io/prototypes/6o515jyWWjteABweL73z/player
-
-*** 
-
- 
 
 
+# Reunión de equipo
+### Sprint 1
+#### Semana 1  https://video-evidencia-reunion.com/
+#### Semana 2  https://video-evidencia-reunion.com/
 
-2. Configurar el repositorio para que tenga tres “milestones” (uno por cada sprint de desarrollo) con sus respectivas fechas y las etiquetas que el equipo decida. https://docs.github.com/es/issues/using-labels-and-milestones-to-track-work/viewing-your-milestones-progress
 
+# Prototipo digital 
+### Para interactuar con el prototipo: https://app.uizard.io/p/282d1f0e
 
-4. Una vez tengan el tablero, y con base en el backlog, milestones y etiquetas, deben crear issues por cada tarea haciendo uso del tablero. Las tareas deben estar asignadas a los miembros del equipo. Recomendación: la distribución de las tareas debe ser equilibrada y concertada buscando lograr la meta al final de cada semana, de cada iteración y del proyecto en general. Puede que una distribución por número de tareas no sea adecuada, teniendo en cuenta que unas tareas pueden ser más complejas o conllevar más tiempo que otras.
+![Prototipo general](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/prototipo.png) 
+### Navegación
+![Navegación](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/prototipo_navegacion.png)
