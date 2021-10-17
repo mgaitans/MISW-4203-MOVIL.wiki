@@ -1,1 +1,1 @@
-[Prototipo](https://app.uizard.io/p/644cda23)
+En el siguiente [enlace](https://app.uizard.io/p/282d1f0e) puede interactuar con el prototipo creado por para la versión móvile de Vinilos.
