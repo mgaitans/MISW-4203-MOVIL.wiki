@@ -13,7 +13,7 @@
 |Desarrollo iteración 1 se implementaran dos historias de usuario |
 |Desarrollo iteración 2 se implementaran tres historias de usuario | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Tiempos estipulados por el equipo| Desarrollo remoto, Meet, Zoom | 
 |Desarrollo iteración 3 se implementaran tres historias de usuario | Ginett Rosales<br/> Angelica Gaitan<br/> Carlos Pinto<br/> Daniel Quiceno | Tiempos estipulados por el equipo| Desarrollo remoto, Meet, Zoom | 
-|Las tareas del proyecto se gestionarán desde un tablero de Jira. <br/>En este tablero se crearan las tareas del backlog del producto y se reportarán los bugs encontrado en las pruebas.| 
+|Las tareas del proyecto se gestionarán desde un tablero de GitHub. <br/>En este tablero se crearan las tareas del backlog del producto y se reportarán los bugs encontrado en las pruebas.| 
 |El repositorio se gestionará con GitHub y el flujo de trabajo será Gitflow.|
 |El desarrollador debe hacer pull antes de cada push al repositorio de sus cambios.|
 |Cada miembro del equipo debe hacer un fork del reposirotio principal y mantenerlo actualizado.|
