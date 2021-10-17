@@ -1,5 +1,5 @@
 #### Flujo de trabajo
-* [Flujo de trabajo](flujo-de-trabajo)
+* [Flujo de trabajo y metodología](Flujo-de-trabajo-y-metodología)
 #### Prototipo
 * [Prototipo](prototipo)
 #### Historias de usuario
