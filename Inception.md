@@ -1,4 +1,24 @@
- 
+# Objetivos
+* Desarrollar la  aplicación Android nativa, que usa el patrón Model-View-ViewModel (MVVM) y consume servicios expuestos en una API REST para la aplicación web _Vinilos_
+* Usar buenas prácticas para prevenir errores de desempeño, en aplicaciones móviles, que están relacionados con consumo de recursos (memoria, CPU)
+* Evaluar la calidad de una aplicación Android nativa, mediante el uso de herramientas para automatización de pruebas de fragmentación, reconocimiento, de extremo a extremo y basadas en APIs
+* Aplicar técnicas y prácticas de ingeniería de software ágil para desarrollo de aplicaciones móviles
+
+# Descripción
+El equipo ha sido contratado por la empresa The Software Design Company (TSDC) para crear la versión para dispositivos móviles de la aplicación _Vinilos_. Para la versión móvil se usará una API REST que está previamente desarrollada y es muy similar a la API que estamos usando en la versión web de _Vinilos_. El reto principal con la versión móvil de _Vinilos_ es replicar la funcionalidad existente, teniendo en cuenta las restricciones de diseño que imponen los dispositivos móviles a nivel de hardware, políticas del sistema operativo Android y su modelo de programación. El desarrollo del proyecto sera realizado usando el lenguaje de programanción Kotlin.
+
+## Enunciado del proyecto Vinilos
+Pese al auge de las plataformas digitales de música como iTunes o Spotify, existe un creciente grupo de personas que prefieren escuchar música en formatos tradicionales como los discos en vinilo. Es por esta razón que se quiere desarrollar una aplicación que proporcione al coleccionista aficionado la posibilidad de adquirirlos nuevos o usados, ya sea mediante compra o intercambio.<br>
+Se espera que por medio de este sistema los usuarios visitantes y los coleccionistas puedan conocer los vinilos disponibles. Por cada uno, la información de los músicos, las canciones y, para los artistas, los premios que el artista ha recibido (si es que tiene alguno). Adicionalmente, un coleccionista debe poder comprar, vender o intercambiar álbumes.<br>
+Un coleccionista puede ser comprador, vendedor o ambos. La información del coleccionista debe incluir su nombre, información de contacto (teléfono y correo electrónico) la cual es privada para el sistema, y sus artistas favoritos.<br>
+Un coleccionista puede ser comprador, vendedor o ambos. La información del coleccionista debe incluir su nombre, información de contacto (teléfono y correo electrónico) la cual es privada para el sistema, y sus artistas favoritos<br>
+La aplicación debe ser muy llamativa para los usuarios e incluir una galería en donde sea fácil filtrar y buscar por distintos criterios como el nombre del album, del artista, de la casa discográfica o del género.<br>
+Cada álbum debe caracterizarse por un nombre, la imagen de la carátula, la fecha de salida al mercado, una descripción, el género, la casa discográfica, el artista (o lista de artistas) y el listado de tracks. Los usuarios registrados en la aplicación pueden hacer comentarios sobre los álbumes.<br>
+Del artista (que puede ser un músico o una banda) se requiere información como su nombre, una fotografía y un texto con una breve descripción. Si es una banda se debe conocer la fecha de formación, mientras que si es un músico se requiere su fecha de nacimiento.<br>
+También es importante conocer los premios que ha recibido el artista y la organización que otorga los premios.
+### Modelo conceptual
+![](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/modelo_conceptual.png)
+
 # Backlog
 En el siguiente proyecto sólo se listan las HU que pertenecen al Backlog del proyecto de acuerdo a las iteraciones planificadas.
 https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
@@ -6,7 +26,6 @@ https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
 # Tablero del proyecto
 Los issues estan organizados por labels: `HU` y `subtask`. Así mismo se crearon 3 Milestones `Sprint 1` `Sprint 2` y `Sprint 3` según las iteraciones planteadas pare el proyecto.
 https://github.com/mgaitans/MISW-4203-MOVIL/projects/1
-
 
 # Mapa de Historias de Usuario
 
