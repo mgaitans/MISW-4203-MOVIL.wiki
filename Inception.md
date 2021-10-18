@@ -43,7 +43,17 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 [Reunión de planeación](https://drive.google.com/file/d/1v7a_14DGbpUaDqb3D7SwQ-dz6QcLN9_d/view?usp=sharing)
 
 ### Sprint 1
-#### Semana 1  https://video-evidencia-reunion.com/
+#### Semana 1
+##### Temas y acuerdos alcanzados en la reunión
+1. Conformacición del equipo
+2. Accuerdos
+3. Metodología
+4. Establecer la reunión de planeación
+5. Distribuir las HU para realizar el detalle antes de la planeación
+6. Se estrableción la metodología de trabajo para la gestión de tareas en GitHub
+7. Se estableció la herraienta [https://uizard.io/](Uizard.io) para crear el prototipo de la aplicación
+8. Se revisó el enunciado del proyecto y las HU
+
 #### Semana 2  https://video-evidencia-reunion.com/
 
 
