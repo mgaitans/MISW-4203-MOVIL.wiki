@@ -39,6 +39,9 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 
 
 # Reunión de equipo
+### Planeación
+https://drive.google.com/file/d/1v7a_14DGbpUaDqb3D7SwQ-dz6QcLN9_d/view?usp=sharing
+
 ### Sprint 1
 #### Semana 1  https://video-evidencia-reunion.com/
 #### Semana 2  https://video-evidencia-reunion.com/
