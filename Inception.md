@@ -54,7 +54,7 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 7. Se estableció la herraienta [https://uizard.io/](Uizard.io) para crear el prototipo de la aplicación
 8. Se revisó el enunciado del proyecto y las HU
 
-#### Semana 2  https://video-evidencia-reunion.com/
+#### Semana 2
 
 
 # Prototipo digital 
