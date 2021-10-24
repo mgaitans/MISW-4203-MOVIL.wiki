@@ -40,10 +40,19 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 
 # Reunión de equipo
 ### Planeación
+Para la estimación de las HU se uso la técnica **T-Shirt Sizing**, consiste en que miembro del equipo indica si considera que la tarea a estimar es: _XS (Extra Small)_, _S (Small)_, _M (Medium)_, _L (Large_), _XL (extra-large)_ o _XXL (Double Extra-Large)_.
+Se considera que la talla L equivale a 8 puntos de HU según la secuencia de Fibonacci, esto solo para ayudarnos a estimar los puntos de HU a partir la HU base y realizar el cálculo de velocidad.
 [Reunión de planeación](https://drive.google.com/file/d/1v7a_14DGbpUaDqb3D7SwQ-dz6QcLN9_d/view?usp=sharing)
 
-### Sprint 1
+### Inception
 #### Semana 1
+##### Paticipantes
+| Nombre                | Correo                     |
+|-----------------------|----------------------------|
+| Ginett Rosales        | g.rosales@uniandes.edu.co  |
+| Carlos Pinto          | c.pintov@uniandes.edu.co   |
+| Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
+| Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
 ##### Temas y acuerdos alcanzados en la reunión
 1. Conformacición del equipo
 2. Accuerdos
@@ -55,7 +64,17 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 8. Se revisó el enunciado del proyecto y las HU
 
 #### Semana 2
-
+##### Paticipantes
+| Nombre                | Correo                     |
+|-----------------------|----------------------------|
+| Ginett Rosales        | g.rosales@uniandes.edu.co  |
+| Carlos Pinto          | c.pintov@uniandes.edu.co   |
+| Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
+| Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
+##### Temas y acuerdos alcanzados en la reunión
+1. Revisión de ambiente local
+2. Revision de feedback del tutor
+2. Asignación de tareas
 
 # Prototipo digital 
 ### Para interactuar con el prototipo: https://app.uizard.io/p/282d1f0e
