@@ -24,7 +24,7 @@ En el siguiente proyecto sólo se listan las HU que pertenecen al Backlog del pr
 https://github.com/mgaitans/MISW-4203-MOVIL/projects/2
 
 # Tablero del proyecto
-Los issues estan organizados por labels: `HU` y `subtask`. Así mismo se crearon 3 Milestones `Sprint 1` `Sprint 2` y `Sprint 3` según las iteraciones planteadas pare el proyecto.
+Los issues estan organizados por labels: `HU` y `subtask`. Así mismo se crearon 3 Milestones `Sprint 1` `Sprint 2` y `Sprint 3` según las iteraciones planteadas pare el proyecto. Se decidio que en este proyecto solo se tendran listadas las subtareas para tener un mejor entendiemiento del estatus de los issues en el transcurso del Sprint.
 https://github.com/mgaitans/MISW-4203-MOVIL/projects/1
 
 # Mapa de Historias de Usuario
