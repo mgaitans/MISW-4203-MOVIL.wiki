@@ -42,6 +42,7 @@ Para el `Sprint 1` la velocidad da un total de 25 puntos.
 ### Planeación
 Para la estimación de las HU se uso la técnica **T-Shirt Sizing**, consiste en que miembro del equipo indica si considera que la tarea a estimar es: _XS (Extra Small)_, _S (Small)_, _M (Medium)_, _L (Large_), _XL (extra-large)_ o _XXL (Double Extra-Large)_.
 Se considera que la talla L equivale a 8 puntos de HU según la secuencia de Fibonacci, esto solo para ayudarnos a estimar los puntos de HU a partir la HU base y realizar el cálculo de velocidad.
+
 [Reunión de planeación](https://drive.google.com/file/d/1v7a_14DGbpUaDqb3D7SwQ-dz6QcLN9_d/view?usp=sharing)
 
 ### Inception
@@ -75,6 +76,9 @@ Se considera que la talla L equivale a 8 puntos de HU según la secuencia de Fib
 1. Revisión de ambiente local
 2. Revision de feedback del tutor
 2. Asignación de tareas
+
+##### Video de la reunión de grupo
+[Reunión Semana 2](https://drive.google.com/file/d/1t1QQIsg4E6bUBEAJ2qQ7Pp0ZMAWHmjGN/view?usp=sharing)
 
 # Prototipo digital 
 ### Para interactuar con el prototipo: https://app.uizard.io/p/282d1f0e
