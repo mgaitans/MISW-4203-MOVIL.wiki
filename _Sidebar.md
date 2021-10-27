@@ -7,7 +7,7 @@
 #### Inception
 * [Inception](Inception)
 #### Sprint 1
-* [Retrospectivo](retrospectivo) 
+* [Retrospectivo - semana 3](retrospectivo) 
 * [Sprint 1](Sprint1) 
 #### Sprint 2
 * [Sprint 2](Sprint2) 
