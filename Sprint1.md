@@ -12,7 +12,7 @@ Historias de usuario implementadas:
 | Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
 | Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
 ##### Temas y acuerdos alcanzados en la reunión
-1. Crear tareas trasversales 
+1. Crear tareas transversales 
 2. Refinar tareas para Sprint 1
 3. Definir el siguiente encuentro
 ## Retrospectiva
