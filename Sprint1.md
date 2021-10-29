@@ -3,5 +3,17 @@ Historias de usuario implementadas:
 * [HU01](https://github.com/mgaitans/MISW-4203-MOVIL/issues/53)
 * [HU02](https://github.com/mgaitans/MISW-4203-MOVIL/issues/63) 
 ## Reuniones de Equipo
+#### Semana 1
+##### Paticipantes
+| Nombre                | Correo                     |
+|-----------------------|----------------------------|
+| Ginett Rosales        | g.rosales@uniandes.edu.co  |
+| Carlos Pinto          | c.pintov@uniandes.edu.co   |
+| Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
+| Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
+##### Temas y acuerdos alcanzados en la reunión
+1. Crear tareas trasversales 
+2. Refinar tareas para Sprint 1
+3. Definir el siguiente encuentro
 ## Retrospectiva
 
