@@ -8,6 +8,7 @@
 * [Historias de usuario](Historias-de-usuario) 
 #### Inception
 * [Inception](Inception)
+* [Retrospectiva - semana 3](Retrospectiva)
 #### Sprint 1
 * [Sprint 1](Sprint1) 
 #### Sprint 2
