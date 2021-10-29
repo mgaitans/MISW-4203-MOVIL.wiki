@@ -86,3 +86,4 @@ Se considera que la talla L equivale a 8 puntos de HU según la secuencia de Fib
 ![Prototipo general](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/prototipo.png) 
 ### Navegación
 ![Navegación](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/prototipo_navegacion.png)
+# Retrospectiva
