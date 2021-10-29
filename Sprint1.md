@@ -15,5 +15,10 @@ Historias de usuario implementadas:
 1. Crear tareas transversales 
 2. Refinar tareas para Sprint 1
 3. Definir el siguiente encuentro
+
+##### Evidencia de la Reunión de Grupo
+[Reunión de Grupo Semana 3](https://drive.google.com/file/d/1yaAQoGmeQlZMCSDjTVbyk_xVmahtaWfu/view?usp=sharing)
+
 ## Retrospectiva
+
 
