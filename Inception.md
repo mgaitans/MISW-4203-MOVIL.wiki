@@ -78,7 +78,7 @@ Se considera que la talla L equivale a 8 puntos de HU según la secuencia de Fib
 2. Asignación de tareas
 
 ##### Video de la reunión de grupo
-[Reunión Semana 2](https://drive.google.com/file/d/1t1QQIsg4E6bUBEAJ2qQ7Pp0ZMAWHmjGN/view?usp=sharing)
+[Reunión Semana 2](https://drive.google.com/file/d/1fzm-vrXMiSwa9H5E2smwBGoQz6W7Zanv/view?usp=sharing)
 
 # Prototipo digital 
 ### Para interactuar con el prototipo: https://app.uizard.io/p/282d1f0e
