@@ -19,7 +19,10 @@ Historias de usuario implementadas:
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 3](https://drive.google.com/file/d/1yaAQoGmeQlZMCSDjTVbyk_xVmahtaWfu/view?usp=sharing)
 
-## Evidencia de la Estrategia de Pruebas
+## Arquitectura
+[Arquitectura](https://docs.google.com/document/d/1AsdUk-TscuEhxDMhjPJ00OiPp-dVa5rJqqYMUiQikVg/edit?usp=sharing)
+
+## Estrategia de Pruebas
 [Estrategia de Pruebas](https://docs.google.com/document/d/1jLF0fW56mrM4ZUK54AzOpyZTySww41sY/edit)
 
 ## Retrospectiva
