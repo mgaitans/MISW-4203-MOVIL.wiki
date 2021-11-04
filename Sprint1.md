@@ -30,6 +30,7 @@ Historias de usuario implementadas:
 ##### Temas y acuerdos alcanzados en la reunión
 1. Planificar tareas de la semana
 2. Revisar asignación de tareas
+3. Establecer fecha de la proxima reunión
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 4]()
 
