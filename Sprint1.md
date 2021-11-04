@@ -3,7 +3,7 @@ Historias de usuario implementadas:
 * [HU01](https://github.com/mgaitans/MISW-4203-MOVIL/issues/53)
 * [HU02](https://github.com/mgaitans/MISW-4203-MOVIL/issues/63) 
 ## Reuniones de Equipo
-#### Semana 1
+#### Semana 3
 ##### Paticipantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
@@ -18,6 +18,20 @@ Historias de usuario implementadas:
 
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 3](https://drive.google.com/file/d/1yaAQoGmeQlZMCSDjTVbyk_xVmahtaWfu/view?usp=sharing)
+#### Semana 4
+
+##### Paticipantes
+| Nombre                | Correo                     |
+|-----------------------|----------------------------|
+| Ginett Rosales        | g.rosales@uniandes.edu.co  |
+| Carlos Pinto          | c.pintov@uniandes.edu.co   |
+| Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
+| Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
+##### Temas y acuerdos alcanzados en la reunión
+1. Planificar tareas de la semana
+2. Revisar asignación de tareas
+##### Evidencia de la Reunión de Grupo
+[Reunión de Grupo Semana 4]()
 
 ## Arquitectura
 [Arquitectura](https://docs.google.com/document/d/1AsdUk-TscuEhxDMhjPJ00OiPp-dVa5rJqqYMUiQikVg/edit?usp=sharing)
