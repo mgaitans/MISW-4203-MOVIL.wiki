@@ -3,7 +3,9 @@ Historias de usuario implementadas:
 * [HU01](https://github.com/mgaitans/MISW-4203-MOVIL/issues/53)
 * [HU02](https://github.com/mgaitans/MISW-4203-MOVIL/issues/63) 
 ## Reuniones de Equipo
-#### Semana 3
+#### Semana 3 
+`Fecha: Martes, 26 de Octubre`
+`Hora: 18:50`
 ##### Paticipantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
@@ -19,7 +21,8 @@ Historias de usuario implementadas:
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 3](https://drive.google.com/file/d/1yaAQoGmeQlZMCSDjTVbyk_xVmahtaWfu/view?usp=sharing)
 #### Semana 4
-
+`Fecha: Lunes, 01 de Noviembre`
+`Hora: 18:40`
 ##### Paticipantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
