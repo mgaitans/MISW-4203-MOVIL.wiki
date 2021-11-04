@@ -35,7 +35,7 @@ Historias de usuario implementadas:
 2. Revisar asignación de tareas
 3. Establecer fecha de la proxima reunión
 ##### Evidencia de la Reunión de Grupo
-[Reunión de Grupo Semana 4]()
+[Reunión de Grupo Semana 4](https://drive.google.com/file/d/1wpiC8jDPGMsEMWz9d2cvBo_W7-8zkG2Q/view?usp=sharing)
 
 ## Arquitectura
 [Arquitectura](https://docs.google.com/document/d/1AsdUk-TscuEhxDMhjPJ00OiPp-dVa5rJqqYMUiQikVg/edit?usp=sharing)
