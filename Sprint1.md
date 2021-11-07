@@ -38,7 +38,7 @@ Historias de usuario implementadas:
 [Reunión de Grupo Semana 4](https://drive.google.com/file/d/1wpiC8jDPGMsEMWz9d2cvBo_W7-8zkG2Q/view?usp=sharing)
 
 ## Arquitectura
-[Arquitectura](https://docs.google.com/document/d/1AsdUk-TscuEhxDMhjPJ00OiPp-dVa5rJqqYMUiQikVg/edit?usp=sharing)
+[Arquitectura](https://docs.google.com/document/d/17Vv1Jr7R4rP4Ke0jSdTcFSAxzT69Genm/edit)
 
 ## Estrategia de Pruebas
 [Estrategia de Pruebas](https://docs.google.com/document/d/1jLF0fW56mrM4ZUK54AzOpyZTySww41sY/edit)
