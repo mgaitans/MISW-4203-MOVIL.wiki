@@ -42,3 +42,6 @@ Historias de usuario implementadas:
 
 ## Estrategia de Pruebas
 [Estrategia de Pruebas](https://docs.google.com/document/d/1jLF0fW56mrM4ZUK54AzOpyZTySww41sY/edit)
+
+## Retrospectiva
+[Enlace a retrospectiva](https://github.com/mgaitans/MISW-4203-MOVIL/wiki/Retrospectivas#retrospectiva-sprint-1)
