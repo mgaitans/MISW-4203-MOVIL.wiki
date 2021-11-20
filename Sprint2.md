@@ -1,8 +1,10 @@
-## Sprint Backlog
-[HU11](https://github.com/mgaitans/MISW-4203-MOVIL/issues/12)
-[HU07](https://github.com/mgaitans/MISW-4203-MOVIL/issues/11)
-[HU05](https://github.com/mgaitans/MISW-4203-MOVIL/issues/10)
-## Reuniones de Equipo
+###  Historias de usuario implementadas  
+| Sprint 1                                                        |  Sprint 2|
+|-----------------------                                          |----------------------------|
+| [HU01](https://github.com/mgaitans/MISW-4203-MOVIL/issues/53)  | [HU11](https://github.com/mgaitans/MISW-4203-MOVIL/issues/12) |
+| [HU02](https://github.com/mgaitans/MISW-4203-MOVIL/issues/63)  | [HU07](https://github.com/mgaitans/MISW-4203-MOVIL/issues/11)   |
+|                                                                | [HU05](https://github.com/mgaitans/MISW-4203-MOVIL/issues/10)  | 
+## Reuniones de Equipo 
 #### Semana 5
 `Fecha: Miercoles, 10 de Noviembre`
 `Hora: 19:30`
@@ -21,4 +23,38 @@
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 5](https://drive.google.com/file/d/1-h-TZKiWnUndYOjJd0zdN7MWYIGiMtb6/view?usp=sharing)
 
-## Retrospectiva
+#### Semana 6
+`Fecha: ***, *** de Noviembre`
+`Hora: **:3**`
+##### Paticipantes
+| Nombre                | Correo                     |
+|-----------------------|----------------------------|
+| Ginett Rosales        | g.rosales@uniandes.edu.co  |
+| Carlos Pinto          | c.pintov@uniandes.edu.co   |
+| Maria Angelica Gaitan | m.gaitans@uniandes.edu.co  |
+| Daniel Quiceno        | d.quicenoc@uniandes.edu.co |
+##### Temas y acuerdos alcanzados en la reunión
+1. Planificar tareas de la semana
+2. Crear tareas transversales
+3. Revisar asignación de tareas
+4. Establecer fecha de la proxima reunión
+##### Evidencia de la Reunión de Grupo
+[Reunión de Grupo Semana 6](https://drive.google.com/file/d/1-h-TZKiWnUndYOjJd0zdN7MWYIGiMtb6/view?usp=sharing)
+
+## Retrospectiva Sprint 1
+[Link Retrospectiva](https://miro.com/app/board/o9J_lkW9XYU=/)
+
+#   Documentación
+
+## Arquitectura
+[Arquitectura](https://docs.google.com/document/d/1yAup3pwOQNXa1jHCfWzMMgHct7-MpY2M/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
+
+## Estrategia de Pruebas
+[Estrategia de Pruebas](https://docs.google.com/document/d/1UqVGinQ_phPA1BjgOD-g9DTnA2Mou0ul/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
+
+## Reflexión de la estimación de la iteración 1.
+* Gráfica de velocidad. 
+
+## Reporte del perfilamiento de la app.
+
+# Diseño y construcción
