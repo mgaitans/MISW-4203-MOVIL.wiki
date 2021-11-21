@@ -53,7 +53,7 @@
 [Estrategia de Pruebas](https://docs.google.com/document/d/1UqVGinQ_phPA1BjgOD-g9DTnA2Mou0ul/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
 
 ## Reflexión de la estimación de la iteración 1.
-* Gráfica de velocidad. 
+[Análisis de Velocidad](https://docs.google.com/document/d/1GbBSUeG7njsY9X45vdt6IXlzpHz1qF843kLwPCBArc8/edit?usp=sharing)
 
 ## Reporte del perfilamiento de la app.
 
