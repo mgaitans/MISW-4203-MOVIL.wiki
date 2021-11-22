@@ -6,9 +6,9 @@
 |                                                                | [HU05](https://github.com/mgaitans/MISW-4203-MOVIL/issues/10)  | 
 ## Reuniones de Equipo 
 #### Semana 5
-`Fecha: Miercoles, 10 de Noviembre`
+`Fecha: Miércoles, 10 de Noviembre`
 `Hora: 19:30`
-##### Paticipantes
+##### Participantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
 | Ginett Rosales        | g.rosales@uniandes.edu.co  |
@@ -19,14 +19,14 @@
 1. Planificar tareas de la semana
 2. Crear tareas transversales
 3. Revisar asignación de tareas
-4. Establecer fecha de la proxima reunión
+4. Establecer fecha de la próxima reunión
 ##### Evidencia de la Reunión de Grupo
 [Reunión de Grupo Semana 5](https://drive.google.com/file/d/1-h-TZKiWnUndYOjJd0zdN7MWYIGiMtb6/view?usp=sharing)
 
 #### Semana 6
-`Fecha: ***, *** de Noviembre`
-`Hora: **:3**`
-##### Paticipantes
+`Fecha: Martes, 16 de Noviembre,`
+`Hora: **20:23**`
+##### Participantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
 | Ginett Rosales        | g.rosales@uniandes.edu.co  |
@@ -37,9 +37,9 @@
 1. Planificar tareas de la semana
 2. Crear tareas transversales
 3. Revisar asignación de tareas
-4. Establecer fecha de la proxima reunión
+4. Establecer fecha de la próxima reunión
 ##### Evidencia de la Reunión de Grupo
-[Reunión de Grupo Semana 6](https://drive.google.com/file/d/1-h-TZKiWnUndYOjJd0zdN7MWYIGiMtb6/view?usp=sharing)
+[Reunión de Grupo Semana 6](https://drive.google.com/file/d/1CLnuhfWvh40CcU2gh4bzzJyzHZJYufcA/view?usp=sharing)
 
 ## Retrospectiva Sprint 1
 [Link Retrospectiva](https://miro.com/app/board/o9J_lkW9XYU=/)
