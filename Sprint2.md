@@ -56,7 +56,7 @@
 [Análisis de Velocidad](https://docs.google.com/document/d/1GbBSUeG7njsY9X45vdt6IXlzpHz1qF843kLwPCBArc8/edit?usp=sharing)
 
 ## Reporte del perfilamiento de la app
-[perfilamiento](https://docs.google.com/document/d/1caa91HQOEpwAo6o1DkDwgZTKse_7a9BT/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
+[Perfilamiento](https://docs.google.com/document/d/1caa91HQOEpwAo6o1DkDwgZTKse_7a9BT/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
 
 
 
