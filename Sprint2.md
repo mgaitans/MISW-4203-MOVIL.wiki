@@ -25,7 +25,7 @@
 
 #### Semana 6
 `Fecha: Martes, 16 de Noviembre,`
-`Hora: **20:23**`
+`Hora: 20:23`
 ##### Participantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
@@ -57,4 +57,4 @@
 
 ## Reporte del perfilamiento de la app.
 
-# Diseño y construcción
+
