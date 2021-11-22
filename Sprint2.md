@@ -52,12 +52,11 @@
 ## Estrategia de Pruebas
 [Estrategia de Pruebas](https://docs.google.com/document/d/1UqVGinQ_phPA1BjgOD-g9DTnA2Mou0ul/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
 
-## Reflexión de la estimación de la iteración 1.
+## Reflexión de la estimación de la iteración 1
 [Análisis de Velocidad](https://docs.google.com/document/d/1GbBSUeG7njsY9X45vdt6IXlzpHz1qF843kLwPCBArc8/edit?usp=sharing)
 
 ## Reporte del perfilamiento de la app
 [Perfilamiento](https://docs.google.com/document/d/1caa91HQOEpwAo6o1DkDwgZTKse_7a9BT/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
 
-
-
-
+## Reporte de microptimizaciones de la app
+[Microoptimizaciones](https://docs.google.com/document/d/1KFRH8h_DzRTzKYfWlzs6ctP06XroQTL-GqUN3kYUL4w/edit)
