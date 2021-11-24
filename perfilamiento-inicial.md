@@ -1,4 +1,4 @@
-# Resultados perfilamiento Inicial Iteración 3
+# Resultados perfilamiento Iteración 3
 
 Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 
