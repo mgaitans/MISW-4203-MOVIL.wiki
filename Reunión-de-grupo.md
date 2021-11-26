@@ -1,1 +1,0 @@
-[Reunión de grupo](https://drive.google.com/file/d/1-tl0Rs0Leq-vzm-Us_obCuaedtNrzUT3/view?usp=sharing)
