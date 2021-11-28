@@ -21,3 +21,6 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 |--|--|--| 
 |No hay sugerencias |  [Ver sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/report10.txt)| No hay sugerencias| 
 
+## _Resultados pruebas de accesibilidad final_
+### Pruebas de funcionalidad TalkBack
+### Conclusiones
