@@ -13,10 +13,11 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 
 ### Pruebas de "Test de Accesibilidad" 
 
-| <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen2.png" width="200">  |<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen3.png" width="200">|  <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen4.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen5.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen6.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png" width="200">  |
+| Inicio <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen2.png" width="200">  | Despliegue menú  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen3.png" width="200">| Lista Albumes  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen4.png" width="200">  | Detalle Albumes  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen5.png" width="200">  | Crear Album <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen6.png" width="200">  | Lista Coleccionistas <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen8.png" width="200">  |
 |--|--|--|--|--|--|
-|No hay sugerencias | No hay sugerencias| No hay sugerencias| No hay sugerencias| [sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png = 250x250) | 1|
+|No hay sugerencias | No hay sugerencias| No hay sugerencias| No hay sugerencias| [Ver sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/report9.txt) | No hay sugerencias|
 
+| Detalle Coleccionista  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen9.png" width="200">  |Agregar Álbum a Coleccionista <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen10.png" width="200">| Lista Artistas(Musicos) <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen12.png" width="200"> |
+|--|--|--| 
+|No hay sugerencias |  [Ver sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/report10.txt)| No hay sugerencias| 
 
-
-![d](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png = 250x250)* Imágenes resultado de la aplicación "Test de Accesibilidad"
