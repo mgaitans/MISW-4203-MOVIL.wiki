@@ -7,7 +7,7 @@
 
 #### Semana 7
 `Fecha: Miércoles, 24 de Noviembre`
-`Hora: 18:00`
+`Hora: 21:11`
 ##### Participantes
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
@@ -21,7 +21,7 @@
 3. Revisar asignación de tareas
 4. Establecer fecha de la próxima reunión
 ##### Evidencia de la Reunión de Grupo
-[Reunión de Grupo Semana 7]( xxxxxxxx )
+[Reunión de Grupo Semana 7](https://drive.google.com/file/d/1-tl0Rs0Leq-vzm-Us_obCuaedtNrzUT3/view)
 
 #### Semana 8
 `Fecha: Martes, 30 de Noviembre,`
