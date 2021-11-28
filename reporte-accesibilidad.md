@@ -15,7 +15,7 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 
 | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen2.png" width="200">  |<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen3.png" width="200">|  <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen4.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen5.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen6.png" width="200">  | <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png" width="200">  |
 |--|--|--|--|--|--|
-|2 | 3| 1| 1| 1| 1|
+|No hay sugerencias | No hay sugerencias| No hay sugerencias| No hay sugerencias| [sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png = 250x250) | 1|
 
 
 
