@@ -39,7 +39,7 @@
 3. Revisar asignación de tareas
 4. Establecer fecha de la próxima reunión
 ##### Evidencia de la Reunión de Grupo
-[Reunión de Grupo Semana 8](https://drive.google.com/file/d/1-tl0Rs0Leq-vzm-Us_obCuaedtNrzUT3/view?usp=sharing)
+Reunión de Grupo Semana 8
 
 ## Retrospectiva Sprint 2
 [Link Retrospectiva](https://miro.com/app/board/o9J_lhd5oNM=/)
