@@ -52,3 +52,4 @@ Reunión de Grupo Semana 8
 * ####  [Detalle de las micro-optimizaciones y Buenas Prácticas](https://github.com/mgaitans/MISW-4203-MOVIL/wiki/Detalle-micro-optimizaciones) 
 * ####  [Reporte del perfilamiento de la app](https://docs.google.com/document/d/1caa91HQOEpwAo6o1DkDwgZTKse_7a9BT/edit?usp=sharing&ouid=111052658828314385915&rtpof=true&sd=true)
 * ####  [Reporte del análisis de accesibilidad de la app](https://github.com/mgaitans/MISW-4203-MOVIL/wiki/reporte-accesibilidad )  
+* ####  Resultados Pruebas Iteración 3
