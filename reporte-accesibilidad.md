@@ -17,12 +17,13 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 |--|--|--|--|--|--|
 |No hay sugerencias | No hay sugerencias| No hay sugerencias| No hay sugerencias| [Ver sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/report9.txt) | No hay sugerencias|
 
-| Detalle Coleccionista  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen9.png" width="200">  |Agregar Álbum a Coleccionista <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen10.png" width="200">| Lista Artistas(Musicos) <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1.png" width="200"> |
+| Detalle Coleccionista  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen9.png" width="200">  |Agregar Álbum a Coleccionista <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen10.png" width="200">| Lista Artistas(Musicos) <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen1_artistas.png" width="200"> |
 |--|--|--| 
 |No hay sugerencias |  [Ver sugerencias](https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/report10.txt)| No hay sugerencias| 
 ### Pruebas analizador estático del código **Lint**
-<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen12.png" width="200"> 
-***
+|<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screen12.png" width="1200px"> |Al expandir la categoría Accessibility, se encuentran incidencias detectadas en su interior, esto para comprender qué problemas de accesibilidad existen en el proyecto y en qué lugares del código y cómo resolverlas. Como lo indica el reporte, existen 7 imágenes sin el atributo contentDescription, las cuales se deben corregir, para mejorar la accesibilidad de la app.|
+|--|--| 
+<br/> 
 
 ## _Resultados pruebas de accesibilidad final_
 ### Pruebas de funcionalidad TalkBack
