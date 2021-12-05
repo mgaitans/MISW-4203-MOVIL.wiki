@@ -27,4 +27,8 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 
 ## _Resultados pruebas de accesibilidad final_
 ### Pruebas de funcionalidad TalkBack
+### Pruebas analizador estático del código final **Lint**
+|<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal.png" width="1500px"> |Al ejecutar la pruebas de Lint, en la imagen se puede observar que se solucionaron todos los errores que se presentaban en cuanto a la categoría de accesibilidad.|
+|--|--| 
+
 ### Conclusiones
