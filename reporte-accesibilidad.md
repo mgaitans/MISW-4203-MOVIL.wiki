@@ -29,6 +29,17 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 ### Pruebas de funcionalidad final TalkBack
 * [Video Funcionalidad Final TalkBack](https://drive.google.com/file/d/1o5O0qGYbuM6t_2tvWVbZb5QrddCkIPyh/view?usp=sharing)
 
+### Pruebas de "Test de Accesibilidad" 
+
+| Inicio <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal1.png" width="200">  | Despliegue menú  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal2.png" width="200">| Lista Albumes  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal3.png" width="200">  | Detalle Albumes  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal4.png" width="200">  | Crear Album <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal5.png" width="200">  | Lista Coleccionistas <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal9.png" width="200">  |
+|--|--|--|--|--|--|
+|Accesibilidad sin sugerencias | Accesibilidad sin sugerencias| Accesibilidad sin sugerencias| Accesibilidad sin sugerencias|  Accesibilidad sin sugerencias |Accesibilidad sin sugerencias|
+
+| Detalle Coleccionista  <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal6.png" width="200">  |Agregar Álbum a Coleccionista <br/><img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal7.png" width="200">| Lista Artistas(Musicos) <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal11.png" width="200"> |Detalle Artistas(Musicos) <br/> <img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal12.png" width="200"> | 
+|--|--|--|--|
+|Accesibilidad sin sugerencias | Accesibilidad sin sugerencias| Accesibilidad sin sugerencias| Accesibilidad sin sugerencias|  
+
+
 ### Pruebas analizador estático del código final **Lint**
 |<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal.png" width="1500px"> |Al ejecutar la pruebas de Lint, en la imagen se puede observar que se solucionaron todos los errores que se presentaban en cuanto a la categoría de accesibilidad.|
 |--|--| 
