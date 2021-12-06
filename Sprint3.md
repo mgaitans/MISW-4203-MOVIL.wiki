@@ -1,10 +1,10 @@
-###  Historias de usuario implementadas  
+##  Historias de usuario implementadas  
 | Sprint 1                                                       |  Sprint 2|  Sprint 3|
 |-----------------------                                         |----------------------------|----------------------------|
 | [HU01](https://github.com/mgaitans/MISW-4203-MOVIL/issues/53)  | [HU11](https://github.com/mgaitans/MISW-4203-MOVIL/issues/12) | [HU03](https://github.com/mgaitans/MISW-4203-MOVIL/issues/1)  |
 | [HU02](https://github.com/mgaitans/MISW-4203-MOVIL/issues/63)  | [HU07](https://github.com/mgaitans/MISW-4203-MOVIL/issues/11) |[HU04](https://github.com/mgaitans/MISW-4203-MOVIL/issues/29) |
 |                                                                | [HU05](https://github.com/mgaitans/MISW-4203-MOVIL/issues/10) | [HU06](https://github.com/mgaitans/MISW-4203-MOVIL/issues/12) |
-
+## Reuniones de Equipo 
 #### Semana 7
 `Fecha: Miércoles, 24 de Noviembre`
 `Hora: 21:11`
