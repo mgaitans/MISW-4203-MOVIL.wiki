@@ -1,6 +1,6 @@
 ## _Resultados pruebas de accesibilidad inicial_
-### Pruebas de funcionalidad TalkBack
-* [Video funcionalidad TalkBack](https://drive.google.com/file/d/1Gvg2gWboOcgq7zC-fcfqjlk6e5PqTguM/view?usp=sharing)
+### Pruebas de funcionalidad inicial TalkBack
+* [Video Funcionalidad Inicial TalkBack](https://drive.google.com/file/d/1Gvg2gWboOcgq7zC-fcfqjlk6e5PqTguM/view?usp=sharing)
 
 ### Conclusiones
 Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es necesario realizar ajustes:
@@ -26,9 +26,13 @@ Se puede evidenciar en el video de TalkBack, para la lectura de pantalla es nece
 <br/> 
 
 ## _Resultados pruebas de accesibilidad final_
-### Pruebas de funcionalidad TalkBack
+### Pruebas de funcionalidad final TalkBack
+* [Video Funcionalidad Final TalkBack](https://drive.google.com/file/d/1o5O0qGYbuM6t_2tvWVbZb5QrddCkIPyh/view?usp=sharing)
+
 ### Pruebas analizador estático del código final **Lint**
 |<img src="https://github.com/mgaitans/MISW-4203-MOVIL/blob/main/recursos/screenfinal.png" width="1500px"> |Al ejecutar la pruebas de Lint, en la imagen se puede observar que se solucionaron todos los errores que se presentaban en cuanto a la categoría de accesibilidad.|
 |--|--| 
 
 ### Conclusiones
+Se ajustaron los contentDescription de los elementos, agregar una descripción a las imágenes de los elementos.
+Se ajustaron en el detalle de un álbum seleccionado, no mostraba en su totalidad la información, solo muestra la caratula, como imagen, el resto de elementos no se podía evidenciar par a el lector de pantalla, esto se ajusto..
